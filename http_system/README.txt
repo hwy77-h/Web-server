@@ -1,3 +1,4 @@
+
 Project Documentation
 web_server.py：Server main program
 www/：Web resource directory for testing
@@ -14,8 +15,10 @@ Access via browser:
   http://127.0.0.1:9001/image.png
 
 owerShell Test command
-  curl.exe -i http://127.0.0.1:9001/sample.txt
-  curl.exe -I http://127.0.0.1:9001/sample.txt
-  curl.exe -i http://127.0.0.1:9001/notfound.txt
-  curl.exe -i -H "Connection: close" http://127.0.0.1:9001/sample.txt
+
+  curl.exe -I http://127.0.0.1:9001/index.html
+  curl.exe -I http://127.0.0.1:9001/abc.html
   curl.exe -i -H "If-Modified-Since: Mon, 27 Apr 2028 00:00:00 GMT" http://127.0.0.1:9001/sample.txt
+  curl.exe -i -X POST http://127.0.0.1:9001/
+  curl.exe -i "http://127.0.0.1:9001/%2e%2e/web_server.py"
+  curl.exe -i -H "Connection: close" http://127.0.0.1:9001/sample.txt
